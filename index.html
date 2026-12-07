@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mrs. MaBu – Ausflüge und Veranstaltungen in der Nähe</title>
+<meta name="description" content="Kostenlose Android-App: Spielplätze, Museen, Bäder, Weihnachtsmärkte und Veranstaltungen in der Nähe – für Familien und Erwachsene.">
+<meta property="og:title" content="Mrs. MaBu – Was machen wir heute?"><meta property="og:description" content="Ausflüge und Veranstaltungen in der Nähe – kostenlos für Android.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="hero"><svg viewBox="0 0 400 200" preserveAspectRatio="none"><path d="M-5 185 C120 140 250 195 405 75" stroke="rgba(255,255,255,.2)" stroke-width="1.4" fill="none"/><path d="M-5 205 C135 160 265 212 405 100" stroke="rgba(255,255,255,.1)" stroke-width="1" fill="none"/></svg>
+<div class="brand">Mrs. MaBu</div>
+<h1>Was machen wir heute?</h1>
+<div class="sub">Ausflüge, Orte und Veranstaltungen in der Nähe – für Familien und Erwachsene. Kostenlos, ohne Anmeldung, ohne Werbung.</div>
+</header>
+<main>
+<a class="btn p" id="dl" href="https://github.com/thomasbuitkamp-hub/MrsMaBu-Download/releases/latest/download/MrsMaBu.apk">⬇️ Mrs. MaBu für Android laden</a>
+<p class="note" id="ver" style="text-align:center"></p>
+<div class="feat">
+<div><b>🛝</b>Spielplätze, Parks, Bäder, Museen – mit Öffnungszeiten</div>
+<div><b>🎄</b>Weihnachtsmärkte, Feste, Theater und Konzerte</div>
+<div><b>🌦️</b>Wetter mit Tipp: lieber drinnen oder draußen?</div>
+<div><b>🥂</b>Erwachsenen-Modus für Abende zu zweit</div>
+</div>
+<div class="card" style="margin-top:14px">
+<div class="title" style="font-size:17px">So installierst du die App</div>
+<ol>
+<li>Oben auf „Mrs. MaBu für Android laden“ tippen.</li>
+<li>Die geladene Datei <b>MrsMaBu.apk</b> öffnen.</li>
+<li>Falls Android fragt: „Aus dieser Quelle zulassen“ einschalten und zurück.</li>
+<li>„Installieren“ tippen – fertig. Updates meldet die App danach selbst.</li>
+</ol>
+<p class="note">Die App gibt es nur für Android. Auf dem iPhone funktionieren geteilte Links trotzdem – sie öffnen Google Maps.</p>
+</div>
+</main>
+<script>
+fetch("version.json").then(r=>r.json()).then(v=>{document.getElementById("ver").textContent="Version "+v.versionName}).catch(()=>{});
+</script>
+</body></html>

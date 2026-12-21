@@ -1,0 +1,132 @@
+{
+ "versionCode": 44,
+ "versionName": "1.32",
+ "apk": "https://github.com/thomasbuitkamp-hub/MrsMaBu-Download/releases/latest/download/MrsMaBu.apk",
+ "changelog": [
+  {
+   "version": "1.32",
+   "changes": [
+    "Kein falscher Absturz-Hinweis mehr: Wenn Android die App im Hintergrund schließt, um Speicher zu sparen, ist das kein Absturz",
+    "Protokoll trägt jetzt den richtigen Namen „Mrs. MaBu“"
+   ]
+  },
+  {
+   "version": "1.31",
+   "changes": [
+    "Fast doppelt so viele Veranstaltungsquellen (624 statt 325), u. a. Stadt Erding, Gröbenzell, Eichenau, Moorenweis, Altomünster, Egenhofen, Stadthalle Germering und KOM Olching",
+    "Veranstaltungen nach Art eingeteilt (Konzert & Musik, Kabarett & Comedy, Theater, Märkte, Feste, Führungen …) – im Feld „Alle Arten“ zum Ankreuzen",
+    "Schneller und schonender: Termine werden auf dem Handy gespeichert, jede Website höchstens alle 15 Minuten gefragt – so sperren uns die Seiten nicht",
+    "Umkreis gilt jetzt genau: keine Termine mehr vom Marienplatz, wenn man 3 km um Gröbenzell sucht",
+    "Gottesdienste, interne Vereinstermine und Verwaltungstermine werden im Erwachsenen-Modus ausgeblendet – Christkindlmärkte bleiben",
+    "Vergangene Termine verschwinden automatisch",
+    "Neu in den Einstellungen: Protokoll der letzten Suche mit Ampel je Quelle und „Protokoll teilen“ für die Fehlersuche",
+    "Danke an Vinc für all das!"
+   ]
+  },
+  {
+   "version": "1.30",
+   "changes": [
+    "Neu: Aktivitätssuche mit über 1.000 Freizeitideen – von Angeln, Bogenschießen und Gokart bis Weinmesse, Krimidinner und Christkindlmarkt (Feld „Alle Arten“ → „Aktivität suchen“)",
+    "Gesucht wird gezielt bei OpenStreetMap, in Veranstaltungskalendern (Stichwortsuche bei Eventfrog und muenchen.de) und – mit eigenem Google-Schlüssel – direkt bei Google Maps",
+    "Zu jeder Aktivität ein Knopf, der die Suche in Google Maps am gewählten Ort öffnet",
+    "Einstellungen jetzt als eigene, übersichtliche Seite",
+    "Neu: Feedback direkt aus der App senden – es landet beim Entwickler"
+   ]
+  },
+  {
+   "version": "1.29",
+   "changes": [
+    "Teilen mit Link: Wer den Tipp bekommt, öffnet ihn wahlweise in Mrs. MaBu oder in Google Maps – auch ohne App, sogar auf dem iPhone",
+    "Im geteilten Text steckt auch der Link zum Herunterladen von Mrs. MaBu",
+    "Geteilte Links öffnen in der App direkt die Details mit Entfernung, Route und Quelle",
+    "Neu in den Einstellungen: Quellen-Status – jede Quelle mit grüner (aktiv) oder roter (inaktiv) Leuchte und dem Grund",
+    "Neu in den Einstellungen: Einhand-Bedienung – Auswahl und Knöpfe wandern an den unteren Rand"
+   ]
+  },
+  {
+   "version": "1.28",
+   "changes": [
+    "Neues Design: warmer Farbverlauf mit feiner geschwungener Linie (Orange für Familien, Nachtblau für Erwachsene), weiche Karten auf hellem Grund",
+    "Viel mehr Platz für die Ergebnisse: Auswahl in zwei schlanken Zeilen, Liste/Karte und Wetter sind in den Kopf gewandert",
+    "Der Erwachsenen-Modus wird jetzt in den Einstellungen eingeschaltet"
+   ]
+  },
+  {
+   "version": "1.27",
+   "changes": [
+    "Neues, klares Design: flacher Kopfbereich in Orange (Familie) bzw. Blau (Erwachsene), helle Karten mit feinen Rändern, aufgeräumte Auswahlfelder mit Beschriftung",
+    "Alle Knöpfe und Funktionen sind geblieben"
+   ]
+  },
+  {
+   "version": "1.26",
+   "changes": [
+    "Updates direkt in der App: „Jetzt aktualisieren“ lädt die neue Version mit Fortschrittsanzeige und öffnet gleich die Installation – kein Umweg über Browser und Download-Ordner mehr",
+    "Beim ersten Mal fragt Android einmalig, ob Mrs. MaBu Updates installieren darf"
+   ]
+  },
+  {
+   "version": "1.25",
+   "changes": [
+    "Neu: Hinweis „Update verfügbar“ oben in der App, sobald es eine neuere Version gibt – mit Link zum Herunterladen und der Liste, was neu ist",
+    "„Später“ blendet den Hinweis bis zur nächsten Version aus"
+   ]
+  },
+  {
+   "version": "1.24",
+   "changes": [
+    "Weihnachtsmärkte: alle rund 35 Münchner Christkindlmärkte direkt von muenchen.de – jetzt auch im Familien-Modus und mit Entfernung",
+    "Rund 90 Christkindlmärkte im Umland (MVV-Christkindlmarkttour, z. B. Fürstenfeldbruck, Germering, Olching, Starnberg, Ebersberg, Tegernsee, Rosenheim) sowie Dachau und Erding – mit den richtigen Tagen, auch bei „an allen Adventswochenenden“",
+    "Weihnachtsmärkte haben ein 🎄 und erscheinen im Familien-Modus auch, wenn die Seite sie nicht als Kinderangebot führt",
+    "Gleiche Märkte aus mehreren Quellen werden zusammengefasst"
+   ]
+  },
+  {
+   "version": "1.23",
+   "changes": [
+    "Viel mehr Termine rund um Erding, Dorfen, Taufkirchen (Vils), Landshut und Vilsbiburg: Vereins- und Gemeindetermine aus der Heimat-Info-App von 75 Gemeinden (z. B. Wartenberg, Bockhorn, Fraunberg, Geisenhausen, Essenbach)",
+    "Rund 30 weitere Gemeindekalender, z. B. Taufkirchen (Vils), Ismaning, Zorneding, Lengdorf",
+    "Neu: Stadt Dorfen, Programm des Jakobmayer in Dorfen und Eventbrite für Landshut, Dorfen, Vilsbiburg und Dingolfing",
+    "Reine Online-Termine werden ausgeblendet",
+    "Danke an Vinc für die neuen Quellen!"
+   ]
+  },
+  {
+   "version": "1.22",
+   "changes": [
+    "Neu: Erwachsenen-Modus – Schalter „🥂 Erwachsene“ oben im Kopf",
+    "Eigene Orte für Erwachsene: Therme & Sauna, Biergarten, Aussichtspunkt, Burg & Schloss, Galerie, Kultur & Livemusik, Brauerei, Weingut, Golf, Sehenswürdigkeiten – dazu Museum, Kino, Theater, Bouldern, Bowling, Escape Room u. v. m.",
+    "Veranstaltungen für Erwachsene: Konzerte, Theater, Comedy, Märkte, Feste, Führungen, Ausstellungen (Eventfrog, Stadtportale, muenchen.de, Stadtbibliotheken, Berlin, Gemeindekalender) – Kinderangebote werden ausgeblendet",
+    "Filter nach Tageszeit (tagsüber/abends) statt Altersfilter, eigene Farben mit Abendhimmel"
+   ]
+  },
+  {
+   "version": "1.21",
+   "changes": [
+    "Öffnungszeiten zusätzlich von Google Maps (optional, mit eigenem Google-Schlüssel in den Einstellungen) – für die nächsten Orte automatisch, sonst beim Öffnen der Details",
+    "Details zeigen die Google-Zeiten der ganzen Woche und weisen auf Abweichungen zu OpenStreetMap hin"
+   ]
+  },
+  {
+   "version": "1.20",
+   "changes": [
+    "Ehrlicher Hinweis, wenn nur wenige Veranstaltungen gefunden wurden – mit direkter Websuche für Ort und Datum",
+    "„Im Web suchen“ sucht jetzt gezielt nach Kinderveranstaltungen am gewählten Ort und Datum"
+   ]
+  },
+  {
+   "version": "1.19",
+   "changes": [
+    "Wenn die Auswahl geändert, aber noch nicht gesucht wurde, wird die alte Liste abgeblendet und ein Hinweis angezeigt"
+   ]
+  },
+  {
+   "version": "1.18",
+   "changes": [
+    "Ort, Zeitraum, Umkreis und Kinder als Auswahlfelder in zwei Zeilen – nichts muss mehr seitlich gescrollt werden",
+    "Filter nach Art als Auswahlliste zum Ankreuzen"
+   ]
+  }
+ ],
+ "feedback": "https://script.google.com/macros/s/AKfycbyrWJsUzcN7MN82dLtK4We9jNB7BDBNJabdVeqXLkOzKVousjqTnW8vnIlpw47Tf7Y/exec"
+}

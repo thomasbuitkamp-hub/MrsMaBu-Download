@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geteilt über Mrs. MaBu</title>
+<meta property="og:title" content="Geteilt über Mrs. MaBu"><meta property="og:description" content="Öffnen in Mrs. MaBu oder Google Maps.">
+<link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="hero"><svg viewBox="0 0 400 200" preserveAspectRatio="none"><path d="M-5 185 C120 140 250 195 405 75" stroke="rgba(255,255,255,.2)" stroke-width="1.4" fill="none"/><path d="M-5 205 C135 160 265 212 405 100" stroke="rgba(255,255,255,.1)" stroke-width="1" fill="none"/></svg>
+<div class="brand">Mrs. MaBu</div>
+<h1 id="h">Geteilt mit dir</h1>
+<div class="sub">Öffne den Tipp in der App oder direkt in Google Maps.</div>
+</header>
+<main>
+<div class="card">
+<div class="head"><div class="tile" id="emo">📍</div><div><div class="kind" id="kind"></div><div class="title" id="title"></div></div></div>
+<div class="row" id="rt" hidden><span class="i">🕒</span><span id="time"></span></div>
+<div class="row" id="ra" hidden><span class="i">📍</span><span id="addr"></span></div>
+</div>
+<a class="btn p" id="app" hidden>📱 In Mrs. MaBu öffnen</a>
+<a class="btn s" id="maps" target="_blank" rel="noopener">🗺️ In Google Maps öffnen</a>
+<a class="btn s" id="src" target="_blank" rel="noopener nofollow" hidden>🔗 Zur Veranstaltungsseite</a>
+<a class="btn t" href="../">Noch keine Mrs. MaBu? Kostenlos herunterladen</a>
+<p class="note" style="text-align:center">Angaben stammen von der Quellseite – Zeiten bitte vor dem Losfahren prüfen.</p>
+</main>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), g=function(k){return (q.get(k)||"").trim()};
+  var t=g("t")||"Ausflugstipp", e=g("e")||"📍", k=g("k"), z=g("z"), a=g("a"), la=g("la"), lo=g("lo"), u=g("u");
+  document.title=t+" – geteilt über Mrs. MaBu";
+  document.getElementById("title").textContent=t;
+  document.getElementById("emo").textContent=e;
+  document.getElementById("kind").textContent=k;
+  if(z){document.getElementById("time").textContent=z;document.getElementById("rt").hidden=false}
+  if(a){document.getElementById("addr").textContent=a;document.getElementById("ra").hidden=false}
+  var mq=(la&&lo)?(la+","+lo):(t+(a?", "+a:""));
+  document.getElementById("maps").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(mq);
+  if(/^https?:\/\//.test(u)){var s=document.getElementById("src");s.href=u;s.hidden=false;if(g("v")!=="1")s.textContent="🌐 Zur Website"}
+  if(/Android/i.test(navigator.userAgent)){
+    var app=document.getElementById("app"), fb=new URL("../",location.href).href;
+    var qs=Array.from(q.entries()).map(function(x){return x[0]+"="+encodeURIComponent(x[1])}).join("&");
+    app.href="intent://event?"+qs+"#Intent;scheme=mrsmabu;package=de.mrsmabu;S.browser_fallback_url="+encodeURIComponent(fb)+";end";
+    app.hidden=false;
+  } else {
+    var m=document.getElementById("maps"); m.className="btn p";
+  }
+})();
+</script>
+</body></html>
